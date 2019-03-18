@@ -12,7 +12,9 @@ Les valeurs qui sont importantes pour moi dans mon travail
 
 * L'humain au centre, même le producteur: donc bosser de jour, avoir des weekends, aveoir un salaire décent, une retraite décente, des conditions sociales qui font du sens. 
 
-* Livraisons à vélo
+* Livraisons à vélo. ou plus précisément, réfléchir aux déplacements nécessaire pour la production et la vente de pain. C'est quelque chose qui est pas optimal chez moi aujourd'hui
+
+* Dimension sociale: pain moins cher ou gratuit pour les gens qui n'ont pas les moyens. Pain payé pour ceux qui n'en ont pas (comme les cafés sur le tableau)
 
 * Faire des marchés, c'est une excellente façon d'avoir du contact avec les clients et un retour direct sur la qualité (ouvre tous les pains, clients qui ne reviennent pas, feedback des clients). C'est aussi un gest écologique: ça permet aux gens de venir faire leurs courses à un seul endroit plutôt que de faire 70km en voiture pendant la semaine pour aller chercher leur viande à un endroit, le pain à un autre, le lait dans un troisième...
 
