@@ -1,10 +1,25 @@
 Quelques notes à peu près organisées sur les coopératives d'artisans, les coopératives d'habitation, les concepts à creuser et tout ce qui a trait à la création d'un projet commun avec d'autre sur le plan professionnel et immobilier.
 
+# Ce que j'ai aujourd'hui
+
+# Mon objectif perso:
+
+À moyen terme (5 ans), j'ai envie d'avoir mon laboratoire dans un lieux de vie, genre café et/ou petite restauration, ou il y a du passage, où le café coûte 2.- et ou les gens se retrouvent pour lire la presse, déjeuner, bosser, échanger et prendre l'apéro. Je me vois bosser avec d'autres boulangers pour être capable d'avoir une vie sociale, pour varier les tâches (vente, production, fournisseurs, administratif, développement) pour se soutenir mutuellement et bien sûr se motiver parmis / se tirer en avant parceque je suis intimement convaincu que bosser à plusieurs c'est le futur. J'aimerais faire de la formation / transmettre ce que j'ai appris, faire des stages, des animations, des ateliers, des démonstrations. J'ai envie de documenter sérieusement la vie d'une boulangerie pour permettre à d'autres entrepreneurs d'en créer d'autres. J'ai envie de former de futur boulangers. J'ai envie de moudre moi-même mes céréales et de cuire dans un four à bois à chauffe directe, soit à sôle tournante genre lopis, soit à deux étages, genre voisin. J'ai également envie de cultiver mes propres céréales anciennes, éventuellement en me faisant aider d'un agriculteur. J'aime beaucoup les principes de [Nature et Progrès](http://www.natureetprogres.org/), notamment leur [cahier des charges pour la meunerie et la boulangerie](
+http://www.natureetprogres.org/servicepro/sp101.pdf). J'aimerais bosser dans un pétrin en bois. J'ai envie de développer un aspect social, par exemple au travers de réinsertion professionnel pour faire profiter d'autres personnes de mon parcours et expérience. 
+
 # Prochains steps:
+
+* Prendre contact / aller visiter des boulangerie coopératives pour comprendre comment elles fonctionnent, si c'est ce qui me parle et ce qu'il faut mettre en place. J'en ai déjà quelques uns sous la main, comme [Les Coopains](https://lescoopains.frama.site/), une boulangerie coopérative belge, ou encore [La Miecyclette](http://www.lamiecyclette.fr/) une boulangerie Lyonnaise qui livre à vélo. 
+
+* Prendre contact avec voisin et llopis pour conprendre ce que coûte un four et aller visiter des gens qui utilisent ces fours pour comprendre si c'est ce qu'il nous faut, les plus et les moins. Éventuellement aller parler avec le boulanger des Hôpitaux Vieux, près de Pontarlier ([L'Heure des Tartines](https://lheuredestartines.fr/)), il est super sympa, approchable, et il a construit son four à bois lui-même.
+
+* Éventuellement prendre contact avec la [Ferme Moyses](https://ferme-moyses.alsace/) en Alsace qui cultive des vieux blés d'avant 1900 et les panifie.
 
 L'état de genève a fait un [guide très complet](https://www.apres-ge.ch/sites/default/files/guide_createur_entreprise_sociale_et_solidaire_web.pdf) pour la création d'entreprises sociales. Probablement une excellente marche à suivre pour aller de l'avant
 
-* Mettre sur le papier un projet
+* Où faire
+
+* Mettre sur le papier un projet, pour pouvoir le partager, en discuter, travailler dessus.  Ce document en est un bon début.
 
 # Valeurs prof.
 
