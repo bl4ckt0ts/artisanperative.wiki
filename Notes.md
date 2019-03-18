@@ -1,10 +1,44 @@
 Quelques notes à peu près organisées sur les coopératives d'artisans, les coopératives d'habitation, les concepts à creuser et tout ce qui a trait à la création d'un projet commun avec d'autre sur le plan professionnel et immobilier.
 
+# Prochains steps:
+
+* Mettre sur le papier un projet
+
 # Valeurs prof.
 
 Les valeurs qui sont importantes pour moi dans mon travail
 
-* BIO / demeter / qualité des matières premières: 
+* L'humain au centre, même le producteur: donc bosser de jour, avoir des weekends, aveoir un salaire décent, une retraite décente, des conditions sociales qui font du sens. 
+
+* Livraisons à vélo
+
+* Faire des marchés, c'est une excellente façon d'avoir du contact avec les clients et un retour direct sur la qualité (ouvre tous les pains, clients qui ne reviennent pas, feedback des clients). C'est aussi un gest écologique: ça permet aux gens de venir faire leurs courses à un seul endroit plutôt que de faire 70km en voiture pendant la semaine pour aller chercher leur viande à un endroit, le pain à un autre, le lait dans un troisième...
+
+* BIO / demeter / qualité des matières premières: J'ai envie de bosser en bio, à voir si on veut exiger des labels ou si on veut également développer des liens de confiance avec certains producteurs (par exemple Prâ Melé aujourd'hui qui bossent en biodynamie mais qui ont aucun label).
+
+* Local: utiliser des matières produites ou transformées localement. Réfléchir à ne pas produire si une matière première n'est pas disponible plutôt qu'à produire avec une matière première qui est importée. Par exemple, ne pas faire de pain avec du miel bio, trop cher en suisse pour un usage en cuisine, plutôt que d'importer du miel de bulgarie bon marché.
+
+* Bosser avec nos fournisseurs: pour s'assurer qu'ils aient un prix juste pour leur matières premières et pour s'assurer qu'on ait aussi des bons prix. Par exemple en payant les semances en avance de phase, en partageant le risque de la récolte, etc...
+
+* Bosser avec les clients: avoir des rapports plus riches que client / fournisseur. Essayer de développer une communauté, par exemple avec des abonnements pain, du crowdfunding, de faire participer les clients à la production / vente au-travers d'une structure coopérative, etc...
+
+* Transparence: des recettes, des comptes, des fournisseurs, des salaires, origine des matières premières, etc
+
+* Transmission: donner des cours, du levain, apprendre aux gens à faire du bon pain, documenter le tout
+
+# Projets potentiels:
+
+* Gruyère 2020
+
+* Romont, tout de suiste, CHF 75k de travaux, loyer gratuit
+
+* Fribourg, avec une coopérative d'artisans et une coopérative d'habitation. "Super" marché couvert avec café, artisans du bon goût etc
+
+* Grangette, loyers très bas, tous les travaux sont à faire, un peu perdi mais superbe, dans un ancien moulin
+
+* Ferme de l'Areyna: four petit mais projet dynamique
+
+* Villargirod: tout à déveloper
 
 # Bouquins sur les coopératives d'habitation:
 
