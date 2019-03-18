@@ -2,6 +2,8 @@ Quelques notes à peu près organisées sur les coopératives d'artisans, les co
 
 # Prochains steps:
 
+L'état de genève a fait un [guide très complet](https://www.apres-ge.ch/sites/default/files/guide_createur_entreprise_sociale_et_solidaire_web.pdf) pour la création d'entreprises sociales. Probablement une excellente marche à suivre pour aller de l'avant
+
 * Mettre sur le papier un projet
 
 # Valeurs prof.
