@@ -87,4 +87,8 @@ Les coopératives d'artisans en France sont regroupées sous la [FFCGA](http://w
 
 * [Organisations Opales](https://www.lemonde-apres.com/fr/blog/organisations-opales-definition) et le [bouqin](https://www.amazon.fr/Reinventing-Organizations-illustrée-repenser-management-ebook/dp/B075MD8FBP) qui va avec.
 
+* ISO 26000, guidances on social responsibilities
+
+* Un [stage](https://four-pain-bio.fr/produit/construire-son-four-professionnel-stage-3-jours/) pour construire son propre four à bois maçonné professionel.
+
  
